@@ -1,5 +1,5 @@
 [![GitHub release](https://flat.badgen.net/github/release/FrikandelbroodjeCommunity/SCP-500-Effects/)](https://github.com/FrikandelbroodjeCommunity/SCP-500-Effects/releases/latest)
-[![LabAPI Version](https://flat.badgen.net/static/LabAPI%20Version/v1.1.4)](https://github.com/northwood-studios/LabAPI)
+[![LabAPI Version](https://flat.badgen.net/static/LabAPI%20Version/v2.0.0)](https://github.com/northwood-studios/LabAPI)
 [![Original](https://flat.badgen.net/static/Original/VividZap?icon=github)](https://github.com/VividZap/VividZapSCP500s)
 [![License](https://flat.badgen.net/github/license/FrikandelbroodjeCommunity/SCP-500-Effects/)](https://github.com/FrikandelbroodjeCommunity/SCP-500-Effects/blob/master/LICENSE)
 

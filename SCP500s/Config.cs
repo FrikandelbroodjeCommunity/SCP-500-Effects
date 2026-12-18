@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.ComponentModel;
+using InventorySystem.Items;
 
 namespace SCP500s;
 
